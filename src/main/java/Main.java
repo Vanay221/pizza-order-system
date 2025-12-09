@@ -67,7 +67,7 @@ public class Main {
             System.out.println("Пиццы не найдены.");
         } else {
             for (Pizza pizza : pizzas) {
-                System.out.printf("%d. %s - %.2f руб. (%s, %d см)%n",
+                System.out.printf("%d. %s - Цена: %.2f руб. | Размер: %s (%d см)%n",
                         pizza.getId(),
                         pizza.getName(),
                         pizza.getPrice(),
