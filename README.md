@@ -21,28 +21,7 @@
 - **Markdown** - форматирование документации
 - **Git Bash** - командная строка для Windows
 
-## 📁 Структура проекта
-pizza-order-system/
-├── .git/ # Папка Git репозитория
-├── .gitignore # Файл игнорирования
-├── README.md # Документация проекта (этот файл)
-├── CHANGELOG.md # История изменений
-├── LICENSE # Лицензия MIT
-├── src/ # Исходный код
-│ ├── main/
-│ │ ├── java/
-│ │ │ ├── models/ # Классы-модели
-│ │ │ │ ├── Pizza.java
-│ │ │ │ ├── Customer.java
-│ │ │ │ └── Order.java
-│ │ │ ├── services/ # Сервисные классы
-│ │ │ │ ├── PizzaService.java
-│ │ │ │ ├── OrderService.java
-│ │ │ │ └── CustomerService.java
-│ │ │ └── Main.java # Главный класс
-│ │ └── resources/ # Ресурсы приложения
-│ └── test/ # Тесты (будущее расширение)
-└── docs/ # Дополнительная документация
+
 
 
 ## 🚀 Установка и запуск
